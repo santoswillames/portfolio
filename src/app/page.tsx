@@ -35,7 +35,7 @@ const socials = [
   },
   {
     label: 'YouTube',
-    href: 'https://www.youtube.com/@DevWillChannel?sub_confirmation=1',
+    href: 'https://www.youtube.com/@devwilldev?sub_confirmation=1',
     icon: Youtube,
   },
   {
@@ -45,7 +45,7 @@ const socials = [
   },
   {
     label: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/willames-silva-dos-santos-a26172126/',
+    href: 'https://www.linkedin.com/in/willames-santos-a26172126/',
     icon: Linkedin,
   },
 ]

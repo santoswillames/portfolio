@@ -56,7 +56,7 @@ export default function Social() {
             size="lg"
           >
             <Link
-              href="https://www.youtube.com/@DevWillChannel?sub_confirmation=1"
+              href="https://www.youtube.com/@devwilldev?sub_confirmation=1"
               target="_blank"
             >
               YouTube
@@ -68,7 +68,7 @@ export default function Social() {
             size="lg"
           >
             <Link
-              href="https://www.linkedin.com/in/willames-silva-dos-santos-a26172126/"
+              href="https://www.linkedin.com/in/willames-santos-a26172126/"
               target="_blank"
             >
               LinkedIn
