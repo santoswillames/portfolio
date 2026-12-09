@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "portfolio",
+  "compatibility_date": "2026-12-01",
+  // Serve o export estático do Next (`npm run build` gera a pasta `out`).
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
