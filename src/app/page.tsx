@@ -1,6 +1,7 @@
 import {
   ArrowUpRight,
   Github,
+  MessageCircle,
   Instagram,
   Linkedin,
   Youtube,
@@ -26,6 +27,18 @@ const mono = JetBrainsMono({
 // Link do produto: a landing repassa os parâmetros UTM para o checkout.
 const DEV_READY_URL =
   'https://ready.devwill.dev/?utm_source=instagram&utm_medium=social&utm_content=link_in_bio'
+
+// Consultoria: abre o WhatsApp com a mensagem já escrita.
+const WHATSAPP_NUMBER = '5535998297078'
+const WHATSAPP_MESSAGE =
+  'Olá, Will! Vim pelo devwill.dev e quero saber mais sobre a consultoria de IA com Claude para a minha empresa.'
+const CONSULTORIA_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`
+
+const consultoriaTopics = [
+  'Automação de processos',
+  'Claude para o time',
+  'Agentes e integrações',
+]
 
 const socials = [
   {
@@ -53,11 +66,11 @@ const socials = [
 export const metadata: Metadata = {
   title: { absolute: 'Dev Will · Engenheiro de Software' },
   description:
-    'Engenheiro de Software. Programação, IA e empreendedorismo para devs. Guia DEV READY 2027.',
+    'Engenheiro de Software. Consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
   openGraph: {
     title: 'Dev Will · Engenheiro de Software',
     description:
-      'Programação, IA e empreendedorismo para devs. Guia DEV READY 2027.',
+      'Consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
     url: 'https://devwill.dev',
     siteName: 'devwill.dev',
     locale: 'pt_BR',
@@ -101,12 +114,67 @@ export default function Home() {
           </p>
         </section>
 
-        <section className="mt-12" aria-labelledby="produtos">
+        <section className="mt-12" aria-labelledby="empresas">
+          <h2
+            id="empresas"
+            className={`${mono.className} text-xs uppercase tracking-[0.18em] text-[#14171B]/50`}
+          >
+            Para empresas
+          </h2>
+
+          <a
+            href={CONSULTORIA_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group relative mt-4 block overflow-hidden rounded-2xl border border-[#14171B]/15 bg-white p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#14171B] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#2BD96B] sm:p-7"
+          >
+            <span
+              className={`${mono.className} inline-flex items-center gap-2 rounded-full bg-[#2BD96B]/15 px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-[#0F7A3A]`}
+            >
+              <span className="size-1.5 rounded-full bg-[#2BD96B]" />
+              Consultoria · IA com Claude
+            </span>
+
+            <span className="mt-5 block text-3xl font-extrabold tracking-[-0.03em]">
+              IA na sua empresa
+            </span>
+
+            <span className="mt-3 block leading-relaxed text-[#14171B]/70">
+              Eu te ajudo a colocar o Claude para trabalhar na sua empresa:
+              automatizar processos, configurar o Claude para o seu time usar no
+              dia a dia e criar agentes e integrações com as ferramentas que
+              vocês já usam.
+            </span>
+
+            <span className="mt-5 flex flex-wrap gap-2">
+              {consultoriaTopics.map((topic) => (
+                <span
+                  key={topic}
+                  className={`${mono.className} rounded-full border border-[#14171B]/15 px-3 py-1 text-xs text-[#14171B]/70`}
+                >
+                  {topic}
+                </span>
+              ))}
+            </span>
+
+            <span className="mt-6 flex items-center justify-between gap-4">
+              <span className={`${mono.className} text-sm text-[#14171B]/55`}>
+                Conversa inicial pelo WhatsApp
+              </span>
+              <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#14171B] px-4 py-2.5 text-sm font-bold text-[#F3F1EA] transition-colors group-hover:bg-[#2A2F36]">
+                <MessageCircle className="size-4 text-[#2BD96B]" aria-hidden />
+                Falar comigo
+              </span>
+            </span>
+          </a>
+        </section>
+
+        <section className="mt-10" aria-labelledby="produtos">
           <h2
             id="produtos"
             className={`${mono.className} text-xs uppercase tracking-[0.18em] text-[#14171B]/50`}
           >
-            Produtos
+            Para devs
           </h2>
 
           <a
