@@ -28,6 +28,18 @@ const mono = JetBrainsMono({
 const DEV_READY_URL =
   'https://ready.devwill.dev/?utm_source=instagram&utm_medium=social&utm_content=link_in_bio'
 
+// Treinamento Da Ideia ao Negócio: a landing repassa os parâmetros UTM para o checkout.
+const TREINAMENTO_URL =
+  'https://treinamento.devwill.dev/?utm_source=instagram&utm_medium=social&utm_content=link_in_bio'
+
+const treinamentoTopics = [
+  'Descobrir',
+  'Validar',
+  'Construir',
+  'Prospectar',
+  'Monetizar',
+]
+
 // Consultoria: abre o WhatsApp com a mensagem já escrita.
 const WHATSAPP_NUMBER = '5535998297078'
 const WHATSAPP_MESSAGE =
@@ -64,13 +76,13 @@ const socials = [
 ]
 
 export const metadata: Metadata = {
-  title: { absolute: 'Dev Will · Engenheiro de Software' },
+  title: { absolute: 'Dev Will | Tecnologia, IA e Negócios' },
   description:
-    'Engenheiro de Software. Consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
+    'Engenheiro de Software construindo uma empresa com IA. Aprenda a transformar problemas reais em software e negócio com o treinamento Da Ideia ao Negócio.',
   openGraph: {
-    title: 'Dev Will · Engenheiro de Software',
+    title: 'Dev Will | Tecnologia, IA e Negócios',
     description:
-      'Consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
+      'Problemas reais viram software. Software vira negócio. Eu mostro como, com IA.',
     url: 'https://devwill.dev',
     siteName: 'devwill.dev',
     locale: 'pt_BR',
@@ -91,7 +103,7 @@ export default function Home() {
             <span className="size-2 rounded-full bg-[#2BD96B] shadow-[0_0_10px_#2BD96B]" />
             devwill.dev
           </span>
-          <span>Programação · IA · Negócio</span>
+          <span>Tecnologia · IA · Negócios</span>
         </header>
 
         <section className="mt-16 sm:mt-20">
@@ -108,13 +120,76 @@ export default function Home() {
             dev will<span className="text-[#2BD96B]">.</span>
           </h1>
 
-          <p className="mt-5 max-w-[440px] text-lg leading-relaxed text-[#14171B]/75">
-            Engenheiro de Software. Dev de dia, construindo minha empresa com IA
-            em paralelo. Aqui eu ensino o que aprendo no caminho.
+          <p className="mt-5 max-w-[460px] text-2xl font-bold leading-snug tracking-[-0.02em]">
+            Problemas reais viram software. Software vira negócio
+            <span className="text-[#2BD96B]">.</span>
+          </p>
+
+          <p className="mt-4 max-w-[440px] text-lg leading-relaxed text-[#14171B]/75">
+            Engenheiro de Software construindo uma empresa de tecnologia com IA,
+            em paralelo ao emprego. Aqui eu mostro o caminho: enxergar a
+            oportunidade, construir com IA e encontrar quem pague por isso.
           </p>
         </section>
 
-        <section className="mt-12" aria-labelledby="empresas">
+        <section className="mt-12" aria-labelledby="treinamento">
+          <h2
+            id="treinamento"
+            className={`${mono.className} text-xs uppercase tracking-[0.18em] text-[#14171B]/50`}
+          >
+            Comece por aqui
+          </h2>
+
+          <a
+            href={TREINAMENTO_URL}
+            className="group relative mt-4 block overflow-hidden rounded-2xl bg-[#2BD96B] p-6 text-[#14171B] transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14171B] sm:p-7"
+          >
+            <span
+              aria-hidden
+              className="pointer-events-none absolute -right-16 -top-16 size-48 rounded-full bg-white/40 blur-3xl transition-opacity duration-300 group-hover:opacity-100 sm:opacity-70"
+            />
+
+            <span
+              className={`${mono.className} relative inline-flex items-center gap-2 rounded-full bg-[#14171B] px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-[#2BD96B]`}
+            >
+              <span className="size-1.5 rounded-full bg-[#2BD96B]" />
+              Curso online · Novo
+            </span>
+
+            <span className="relative mt-5 block text-3xl font-extrabold tracking-[-0.03em]">
+              Da Ideia ao Negócio
+            </span>
+
+            <span className="relative mt-3 block leading-relaxed text-[#14171B]/75">
+              Encontre uma oportunidade real, construa o software com IA usando
+              o Claude Code e conquiste seus primeiros clientes. Sem precisar
+              saber programar do zero.
+            </span>
+
+            <span className="relative mt-5 flex flex-wrap gap-2">
+              {treinamentoTopics.map((topic) => (
+                <span
+                  key={topic}
+                  className={`${mono.className} rounded-full border border-[#14171B]/25 px-3 py-1 text-xs text-[#14171B]/80`}
+                >
+                  {topic}
+                </span>
+              ))}
+            </span>
+
+            <span className="relative mt-6 flex items-center justify-between gap-4">
+              <span className={`${mono.className} text-sm text-[#14171B]/70`}>
+                R$ 97 · 7 dias de garantia
+              </span>
+              <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#14171B] px-4 py-2.5 text-sm font-bold text-[#F3F1EA] transition-colors group-hover:bg-[#2A2F36]">
+                Quero começar
+                <ArrowUpRight className="size-4 text-[#2BD96B] transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </span>
+            </span>
+          </a>
+        </section>
+
+        <section className="mt-10" aria-labelledby="empresas">
           <h2
             id="empresas"
             className={`${mono.className} text-xs uppercase tracking-[0.18em] text-[#14171B]/50`}
@@ -234,7 +309,7 @@ export default function Home() {
           </nav>
 
           <p className={`${mono.className} mt-8 text-xs text-[#14171B]/45`}>
-            © 2026 Dev Will · devwill.dev
+            © 2026 Dev Will · Tecnologia, IA e Negócios
           </p>
         </footer>
       </main>
