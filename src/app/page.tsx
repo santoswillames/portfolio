@@ -28,6 +28,18 @@ const mono = JetBrainsMono({
 const DEV_READY_URL =
   'https://ready.devwill.dev/?utm_source=instagram&utm_medium=social&utm_content=link_in_bio'
 
+// Treinamento Da Ideia ao Negócio: a landing repassa os parâmetros UTM para o checkout.
+const TREINAMENTO_URL =
+  'https://treinamento.devwill.dev/?utm_source=instagram&utm_medium=social&utm_content=link_in_bio'
+
+const treinamentoTopics = [
+  'Descobrir',
+  'Validar',
+  'Construir',
+  'Prospectar',
+  'Monetizar',
+]
+
 // Consultoria: abre o WhatsApp com a mensagem já escrita.
 const WHATSAPP_NUMBER = '5535998297078'
 const WHATSAPP_MESSAGE =
@@ -66,11 +78,11 @@ const socials = [
 export const metadata: Metadata = {
   title: { absolute: 'Dev Will · Engenheiro de Software' },
   description:
-    'Engenheiro de Software. Consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
+    'Engenheiro de Software. Treinamento Da Ideia ao Negócio, consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
   openGraph: {
     title: 'Dev Will · Engenheiro de Software',
     description:
-      'Consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
+      'Treinamento Da Ideia ao Negócio, consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
     url: 'https://devwill.dev',
     siteName: 'devwill.dev',
     locale: 'pt_BR',
@@ -114,7 +126,64 @@ export default function Home() {
           </p>
         </section>
 
-        <section className="mt-12" aria-labelledby="empresas">
+        <section className="mt-12" aria-labelledby="treinamento">
+          <h2
+            id="treinamento"
+            className={`${mono.className} text-xs uppercase tracking-[0.18em] text-[#14171B]/50`}
+          >
+            Treinamento
+          </h2>
+
+          <a
+            href={TREINAMENTO_URL}
+            className="group relative mt-4 block overflow-hidden rounded-2xl bg-[#2BD96B] p-6 text-[#14171B] transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14171B] sm:p-7"
+          >
+            <span
+              aria-hidden
+              className="pointer-events-none absolute -right-16 -top-16 size-48 rounded-full bg-white/40 blur-3xl transition-opacity duration-300 group-hover:opacity-100 sm:opacity-70"
+            />
+
+            <span
+              className={`${mono.className} relative inline-flex items-center gap-2 rounded-full bg-[#14171B] px-3 py-1 text-[11px] uppercase tracking-[0.14em] text-[#2BD96B]`}
+            >
+              <span className="size-1.5 rounded-full bg-[#2BD96B]" />
+              Curso online · Novo
+            </span>
+
+            <span className="relative mt-5 block text-3xl font-extrabold tracking-[-0.03em]">
+              Da Ideia ao Negócio
+            </span>
+
+            <span className="relative mt-3 block leading-relaxed text-[#14171B]/75">
+              Encontre uma oportunidade real, construa o software com IA usando
+              o Claude Code e conquiste seus primeiros clientes. Sem precisar
+              saber programar do zero.
+            </span>
+
+            <span className="relative mt-5 flex flex-wrap gap-2">
+              {treinamentoTopics.map((topic) => (
+                <span
+                  key={topic}
+                  className={`${mono.className} rounded-full border border-[#14171B]/25 px-3 py-1 text-xs text-[#14171B]/80`}
+                >
+                  {topic}
+                </span>
+              ))}
+            </span>
+
+            <span className="relative mt-6 flex items-center justify-between gap-4">
+              <span className={`${mono.className} text-sm text-[#14171B]/70`}>
+                R$ 97 · 7 dias de garantia
+              </span>
+              <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#14171B] px-4 py-2.5 text-sm font-bold text-[#F3F1EA] transition-colors group-hover:bg-[#2A2F36]">
+                Quero começar
+                <ArrowUpRight className="size-4 text-[#2BD96B] transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </span>
+            </span>
+          </a>
+        </section>
+
+        <section className="mt-10" aria-labelledby="empresas">
           <h2
             id="empresas"
             className={`${mono.className} text-xs uppercase tracking-[0.18em] text-[#14171B]/50`}
