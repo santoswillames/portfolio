@@ -76,13 +76,13 @@ const socials = [
 ]
 
 export const metadata: Metadata = {
-  title: { absolute: 'Dev Will · Engenheiro de Software' },
+  title: { absolute: 'Dev Will | Tecnologia, IA e Negócios' },
   description:
-    'Engenheiro de Software. Treinamento Da Ideia ao Negócio, consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
+    'Engenheiro de Software construindo uma empresa com IA. Aprenda a transformar problemas reais em software e negócio com o treinamento Da Ideia ao Negócio.',
   openGraph: {
-    title: 'Dev Will · Engenheiro de Software',
+    title: 'Dev Will | Tecnologia, IA e Negócios',
     description:
-      'Treinamento Da Ideia ao Negócio, consultoria de IA com Claude para empresas e o guia DEV READY 2027 para devs.',
+      'Problemas reais viram software. Software vira negócio. Eu mostro como, com IA.',
     url: 'https://devwill.dev',
     siteName: 'devwill.dev',
     locale: 'pt_BR',
@@ -103,7 +103,7 @@ export default function Home() {
             <span className="size-2 rounded-full bg-[#2BD96B] shadow-[0_0_10px_#2BD96B]" />
             devwill.dev
           </span>
-          <span>Programação · IA · Negócio</span>
+          <span>Tecnologia · IA · Negócios</span>
         </header>
 
         <section className="mt-16 sm:mt-20">
@@ -120,9 +120,15 @@ export default function Home() {
             dev will<span className="text-[#2BD96B]">.</span>
           </h1>
 
-          <p className="mt-5 max-w-[440px] text-lg leading-relaxed text-[#14171B]/75">
-            Engenheiro de Software. Dev de dia, construindo minha empresa com IA
-            em paralelo. Aqui eu ensino o que aprendo no caminho.
+          <p className="mt-5 max-w-[460px] text-2xl font-bold leading-snug tracking-[-0.02em]">
+            Problemas reais viram software. Software vira negócio
+            <span className="text-[#2BD96B]">.</span>
+          </p>
+
+          <p className="mt-4 max-w-[440px] text-lg leading-relaxed text-[#14171B]/75">
+            Engenheiro de Software construindo uma empresa de tecnologia com IA,
+            em paralelo ao emprego. Aqui eu mostro o caminho: enxergar a
+            oportunidade, construir com IA e encontrar quem pague por isso.
           </p>
         </section>
 
@@ -131,7 +137,7 @@ export default function Home() {
             id="treinamento"
             className={`${mono.className} text-xs uppercase tracking-[0.18em] text-[#14171B]/50`}
           >
-            Treinamento
+            Comece por aqui
           </h2>
 
           <a
@@ -303,7 +309,7 @@ export default function Home() {
           </nav>
 
           <p className={`${mono.className} mt-8 text-xs text-[#14171B]/45`}>
-            © 2026 Dev Will · devwill.dev
+            © 2026 Dev Will · Tecnologia, IA e Negócios
           </p>
         </footer>
       </main>
